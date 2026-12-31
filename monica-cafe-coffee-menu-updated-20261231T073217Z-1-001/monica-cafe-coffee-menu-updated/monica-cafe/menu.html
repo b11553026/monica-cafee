@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data:; style-src 'self'; script-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="description" content="Monica Café，以細緻甜點與香醇咖啡，收藏日常裡的美好時光。"><title>咖啡與甜點菜單｜Monica Café</title><link rel="stylesheet" href="assets/style.css"></head><body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Monica Café 首頁"><img src="assets/logo.svg" alt="Monica Café"></a>
+  <button class="menu-toggle" aria-label="開啟選單" aria-expanded="false">☰</button>
+  <nav class="nav" aria-label="主要導覽">
+    <a href="index.html" >首頁</a><a href="menu.html" aria-current="page">甜點菜單</a><a href="news.html" >最新消息</a><a href="contact.html" >聯絡我們</a>
+  </nav>
+</header>
+<main><section class="page-hero"><div class="container"><span class="eyebrow">MADE FOR YOUR HAPPY MOMENTS</span><h1 class="section-title">咖啡與甜點</h1><p>從咖啡豆的風土，到甜點的細緻滋味。</p></div></section><section class="coffee-menu container" aria-labelledby="coffee-title">
+  <div class="coffee-heading"><span class="eyebrow">COFFEE COLLECTION</span><h2 class="section-title" id="coffee-title">一杯咖啡，探索不同風土</h2><p class="section-intro">從義式經典到單品手沖，點選每款咖啡，認識它的風味、沖煮方式與咖啡豆產地。</p></div>
+  <div class="coffee-filters" role="group" aria-label="咖啡種類篩選">
+    <button class="coffee-filter active" type="button" data-coffee-filter="全部">全部咖啡</button>
+    <button class="coffee-filter" type="button" data-coffee-filter="義式">義式咖啡</button>
+    <button class="coffee-filter" type="button" data-coffee-filter="單品">單品手沖</button>
+    <button class="coffee-filter" type="button" data-coffee-filter="其他">其他風味</button>
+  </div>
+  <div class="coffee-grid">
+<article class="coffee-card">
+      <button class="coffee-open" type="button" data-coffee="espresso" aria-label="查看濃縮咖啡 Espresso介紹">
+        <img src="assets/espresso-new.webp" alt="濃縮咖啡 Espresso" loading="lazy">
+        <span class="coffee-card-body"><span class="tag">義大利咖啡文化</span><strong>濃縮咖啡 Espresso</strong><small>風味介紹・產地資訊　↗</small></span>
+      </button>
+    </article>
+<article class="coffee-card">
+      <button class="coffee-open" type="button" data-coffee="americano" aria-label="查看美式咖啡 Americano介紹">
+        <img src="https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=900&q=85" alt="美式咖啡 Americano" loading="lazy">
+        <span class="coffee-card-body"><span class="tag">義式咖啡延伸</span><strong>美式咖啡 Americano</strong><small>風味介紹・產地資訊　↗</small></span>
+      </button>
+    </article>
+<article class="coffee-card">
+      <button class="coffee-open" type="button" data-coffee="latte" aria-label="查看拿鐵 Caffè Latte介紹">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85" alt="拿鐵 Caffè Latte" loading="lazy">
+        <span class="coffee-card-body"><span class="tag">義大利</span><strong>拿鐵 Caffè Latte</strong><small>風味介紹・產地資訊　↗</small></span>
+      </button>
+    </article>
+<article class="coffee-card">
+      <button class="coffee-open" type="button" data-coffee="cappuccino" aria-label="查看卡布奇諾 Cappuccino介紹">
+        <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=85" alt="卡布奇諾 Cappuccino" loading="lazy">
+        <span class="coffee-card-body"><span class="tag">義大利</span><strong>卡布奇諾 Cappuccino</strong><small>風味介紹・產地資訊　↗</small></span>
+      </button>
+    </article>
+<article class="coffee-card">
+      <button class="coffee-open" type="button" data-coffee="flatwhite" aria-label="查看澳式馥芮白 Flat White介紹">
+        <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=900&q=85" alt="澳式馥芮白 Flat White" loading="lazy">
+        <span class="coffee-card-body"><span class="tag">澳洲／紐西蘭咖啡文化</span><strong>澳式馥芮白 Flat White</strong><small>風味介紹・產地資訊　↗</small></span>
+      </button>
+    </article>
+<article class="coffee-card">
+      <button class="coffee-open" type="button" data-coffee="mocha" aria-label="查看摩卡咖啡 Caffè Mocha介紹">
+        <img src="https://images.unsplash.com/photo-1579888944880-d98341245702?auto=format&fit=crop&w=900&q=85" alt="摩卡咖啡 Caffè Mocha" loading="lazy">
+        <span class="coffee-card-body"><span class="tag">輕鬆快餐</span><strong>墨西哥捲餅 Caffè Mocha</strong><small>風味介紹・產地資訊　↗</small></span>
+      </button>
+    </article>
+<article class="coffee-card">
+      <button class="coffee-open" type="button" data-coffee="coldbrew" aria-label="查看冷萃咖啡 Cold Brew介紹">
+        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85" alt="冷萃咖啡 Cold Brew" loading="lazy">
+        <span class="coffee-card-body"><span class="tag">冷水長時間浸泡</span><strong>冷萃咖啡 Cold Brew</strong><small>風味介紹・產地資訊　↗</small></span>
+      </button>
+    </article>
+<article class="coffee-card">
+      <button class="coffee-open" type="button" data-coffee="pour" aria-label="查看手沖單品咖啡 Pour Over介紹">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85" alt="手沖單品咖啡 Pour Over" loading="lazy">
+        <span class="coffee-card-body"><span class="tag">依豆款而定</span><strong>手沖單品咖啡 Pour Over</strong><small>風味介紹・產地資訊　↗</small></span>
+      </button>
+    </article>
+<article class="coffee-card">
+      <button class="coffee-open" type="button" data-coffee="ethiopia" aria-label="查看衣索比亞耶加雪菲 Ethiopia Yirgacheffe介紹">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=85" alt="衣索比亞耶加雪菲 Ethiopia Yirgacheffe" loading="lazy">
+        <span class="coffee-card-body"><span class="tag">衣索比亞・南方產區</span><strong>衣索比亞耶加雪菲 Ethiopia Yirgacheffe</strong><small>風味介紹・產地資訊　↗</small></span>
+      </button>
+    </article>
+<article class="coffee-card">
+      <button class="coffee-open" type="button" data-coffee="colombia" aria-label="查看哥倫比亞單品 Colombia介紹">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=900&q=85" alt="哥倫比亞單品 Colombia" loading="lazy">
+        <span class="coffee-card-body"><span class="tag">哥倫比亞・安地斯山區咖啡產帶</span><strong>哥倫比亞單品 Colombia</strong><small>風味介紹・產地資訊　↗</small></span>
+      </button>
+    </article>
+<article class="coffee-card">
+      <button class="coffee-open" type="button" data-coffee="guatemala" aria-label="查看瓜地馬拉安提瓜 Guatemala Antigua介紹">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=85" alt="瓜地馬拉安提瓜 Guatemala Antigua" loading="lazy">
+        <span class="coffee-card-body"><span class="tag">瓜地馬拉・安提瓜火山谷地</span><strong>瓜地馬拉安提瓜 Guatemala Antigua</strong><small>風味介紹・產地資訊　↗</small></span>
+      </button>
+    </article>
+<article class="coffee-card">
+      <button class="coffee-open" type="button" data-coffee="decaf" aria-label="查看低咖啡因咖啡 Decaf介紹">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=85" alt="低咖啡因咖啡 Decaf" loading="lazy">
+        <span class="coffee-card-body"><span class="tag">依原豆產地與脫咖啡因處理法而定</span><strong>低咖啡因咖啡 Decaf</strong><small>風味介紹・產地資訊　↗</small></span>
+      </button>
+    </article>
+  </div>
+  <p class="coffee-disclaimer">※ 產區與風味為咖啡品項的示範介紹；實際使用豆款、莊園、處理法與供應狀況，請以店內當季豆單為準。</p>
+</section>
+<div class="coffee-modal" id="coffee-modal" hidden>
+  <div class="coffee-modal-backdrop" data-close-coffee></div>
+  <section class="coffee-dialog" role="dialog" aria-modal="true" aria-labelledby="coffee-modal-title">
+    <button class="coffee-close" type="button" aria-label="關閉介紹" data-close-coffee>×</button>
+    <img id="coffee-modal-image" src="" alt="">
+    <div class="coffee-modal-copy">
+      <span class="eyebrow" id="coffee-modal-region"></span>
+      <h2 id="coffee-modal-title"></h2>
+      <p id="coffee-modal-desc"></p>
+      <dl>
+        <div><dt>咖啡豆產地</dt><dd id="coffee-modal-origin"></dd></div>
+        <div><dt>烘焙程度</dt><dd id="coffee-modal-roast"></dd></div>
+        <div><dt>建議份量</dt><dd id="coffee-modal-size"></dd></div>
+      </dl>
+      <p class="coffee-modal-note">咖啡風味會因產季、批次、烘焙與沖煮參數略有不同。</p>
+    </div>
+  </section>
+</div>
+<section class="menu-section container"><div class="coffee-heading"><span class="eyebrow">SWEET PAIRINGS</span><h2 class="section-title">甜點搭配</h2><p class="section-intro">為咖啡時光挑選一份剛剛好的甜。</p></div><div class="menu-grid">
+<article class="menu-card"><img src="assets/fruit-party.webp" alt="水果派對"><div><span class="tag">FRESH & FRUITY</span><h3>水果派對</h3><p>以繽紛水果搭配清爽奶霜，酸甜平衡、口感輕盈。</p></div></article>
+<article class="menu-card"><img src="assets/earl-grey-caramel.webp" alt="伯爵焦糖"><div><span class="tag">TEA & CARAMEL</span><h3>伯爵焦糖</h3><p>伯爵茶的淡雅香氣，遇上焦糖的醇厚甜味。</p></div></article>
+<article class="menu-card"><img src="https://images.unsplash.com/photo-1713274789841-99837004d354?auto=format&fit=crop&w=1200&q=80" alt="蜂蜜蛋糕"><div><span class="tag">CLASSIC FAVORITE</span><h3>蜂蜜蛋糕</h3><p>簡單純粹的蜂蜜香，搭配柔軟細緻的蛋糕體。</p></div></article>
+<article class="menu-card"><img src="https://images.unsplash.com/photo-1708184528312-369e82e98885?auto=format&fit=crop&w=1200&q=80" alt="開心果櫻桃蛋糕，開心果蛋糕切片搭配奶油與茶飲"><div><span class="tag">NUTTY & CHERRY</span><h3>開心果櫻桃</h3><p>堅果香氣與果實酸甜交織，帶來豐富口感。</p></div></article>
+</div><p class="section-intro menu-note">品項與供應情況可能依季節調整，歡迎透過聯絡頁面洽詢。</p></section></main>
+<footer class="site-footer"><img src="assets/logo.svg" alt="Monica Café"><div class="footer-links"><a href="index.html">首頁</a><a href="menu.html">甜點菜單</a><a href="news.html">最新消息</a><a href="contact.html">聯絡我們</a></div><p>以一份甜點，留住生活的柔軟時光。</p><p>© 2026 Monica Café. All rights reserved.</p></footer>
+<script src="assets/script.js"></script><script src="assets/coffee-menu.js"></script></body></html>
